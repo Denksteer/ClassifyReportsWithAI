@@ -1,0 +1,4 @@
+Hello, is there a way to export a project activity history for a date range?
+I can see the events in the web interface, but I need to share a copy with my
+team and could not find an export button. If exports are supported, where can I
+download one?

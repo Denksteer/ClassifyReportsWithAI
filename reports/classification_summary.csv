@@ -1,0 +1,6 @@
+filename,category,summary
+01-login-error.md,bug,The system fails to allow users to log in with a newly reset password.
+02-export-question.txt,question,The user is asking if a function exists to export project activity history for a specific date range.
+03-dark-mode-request.md,feature_request,The user is requesting the addition of a dark mode feature for the dashboard.
+04-mobile-crash.txt,bug,The application crashes when the notifications tab is opened on an iPhone 13 running iOS 17.
+05-team-invitations.md,question,The report asks clarifying questions about the workflow and details of team invitations.

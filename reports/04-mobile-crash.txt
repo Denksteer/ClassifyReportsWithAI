@@ -1,0 +1,4 @@
+On an iPhone 13 running iOS 17, the app closes every time I open the
+notifications tab. The rest of the app works. I installed the latest update
+yesterday and have reproduced this about ten times, including after restarting
+the phone.
